@@ -1,3 +1,9 @@
+# --- Fix for ChromaDB compatibility on Streamlit Cloud ---
+__import__('pysqlite3')
+import sys
+sys.modules['sqlite3'] = sys.modules.pop('pysqlite3')
+# ---------------------------------------------------------
+
 import os
 import tempfile
 import streamlit as st
@@ -169,4 +175,5 @@ def main():
 # Entry point for the script
 if __name__ == "__main__":
     main()
+
 
