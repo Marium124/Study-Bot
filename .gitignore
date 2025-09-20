@@ -1,0 +1,12 @@
+Ignore the environment file containing secrets
+.env
+
+Ignore the local vector database directory
+chroma_db_index/
+
+Ignore Python cache files
+pycache/
+*.pyc
+
+Ignore macOS specific files
+.DS_Store
