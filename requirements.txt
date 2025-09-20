@@ -12,6 +12,7 @@ langchain-groq
 
 #Vector DB
 chromadb
+pysqlite3-binary # Add this line for Streamlit Cloud compatibility
 
 #Embeddings
 sentence-transformers
